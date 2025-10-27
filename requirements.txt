@@ -1,0 +1,19 @@
+# R Package Dependencies
+# Install these packages using: install.packages(c("package1", "package2", ...))
+
+tidyverse      # Modern data manipulation and visualization (includes dplyr, ggplot2, tidyr, readr)
+lubridate      # Easy date and time handling
+caret          # Machine learning framework and tools
+randomForest   # Random Forest algorithm for prediction
+corrplot       # Correlation matrix visualizations
+scales         # Scale functions for visualization (dollar, comma formatting)
+shiny          # Interactive web application framework
+shinydashboard # Dashboard layout for Shiny apps
+plotly         # Interactive, publication-quality graphs
+DT             # Interactive data tables for R
+
+# Additional helpful packages (optional)
+# ggthemes     # Additional themes for ggplot2
+# viridis      # Color scales
+# here         # Project-oriented workflow
+

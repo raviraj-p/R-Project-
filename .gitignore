@@ -1,0 +1,65 @@
+# R Project Gitignore
+# ===================
+
+# R Data Files
+*.RData
+*.rda
+*.rds
+analysis_results.RData
+
+# R History
+.Rhistory
+.Rapp.history
+
+# Session Data
+.RData
+
+# User-specific files
+.Ruserdata
+
+# OAuth2 token
+.httr-oauth
+
+# RStudio files
+.Rproj.user/
+*.Rproj
+
+# Temporary files
+*~
+*.swp
+*.swo
+
+# OS Generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large data files (keep CSV in repo if small enough, exclude if too large)
+# Uncomment the next line if your CSV is too large for version control
+# car_prices.csv
+
+# Shiny app data
+rsconnect/
+shinyapps/
+
+# Package development files
+.Rbuildignore
+.Rproj.user
+
+# Output files
+*.pdf
+*.html
+plots/
+output/
+
+# Log files
+*.log
+
+# Cache
+*_cache/
+cache/
+
